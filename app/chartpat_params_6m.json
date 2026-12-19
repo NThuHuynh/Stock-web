@@ -1,0 +1,47 @@
+{
+ "k": 3,
+ "tol": 0.5,
+ "h": 20,
+ "window": 126,
+ "whitelist": [
+  "bull_flag",
+  "double_bottom",
+  "inverse_head_shoulders"
+ ],
+ "split": {
+  "validation_from": "2023-04-04",
+  "test_from": "2024-09-26"
+ },
+ "validation": {
+  "alpha_each": 0.0031,
+  "mua_all": {
+   "n": 113,
+   "avg_pct": -0.07,
+   "base_pct": 0.272,
+   "p": 0.6187
+  },
+  "passes_mua_all": false,
+  "ban_all": {
+   "n": 130,
+   "avg_pct": 0.04,
+   "base_pct": -0.675,
+   "p": 0.2439
+  },
+  "passes_ban_all": false,
+  "mua_sel": {
+   "n": 89,
+   "avg_pct": 0.69,
+   "base_pct": 0.272,
+   "p": 0.3463
+  },
+  "passes_mua_sel": false,
+  "ban_sel": {
+   "n": 0,
+   "avg_pct": null,
+   "base_pct": -0.675,
+   "p": null
+  },
+  "passes_ban_sel": false,
+  "verdict": "KHÔNG thành phần nào vượt benchmark ngẫu nhiên → DỪNG, tín hiệu mô hình giá chỉ mang tính minh họa"
+ }
+}

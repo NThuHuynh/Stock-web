@@ -1,0 +1,245 @@
+{
+ "5": {
+  "task": "cls",
+  "h": 5,
+  "folds": 24,
+  "split": {
+   "train": 252,
+   "validation": 63,
+   "test": 63
+  },
+  "lambda_chosen": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.1,
+   1.0,
+   0.01,
+   0.001,
+   1.0,
+   1.0,
+   0.01,
+   1.0,
+   1.0,
+   1.0,
+   0.1,
+   0.001,
+   0.001,
+   0.01,
+   1.0,
+   1.0,
+   0.01,
+   0.001,
+   1.0,
+   1.0
+  ],
+  "alpha": 0.016666666666666666,
+  "test_rows": 74324,
+  "auc": 0.4876,
+  "logloss": 0.7002,
+  "logloss_baseline": 0.6981,
+  "brier": 0.2535,
+  "base_rate_test": 0.4766,
+  "calibration": [
+   {
+    "pred": 0.417,
+    "realized": 0.5,
+    "n": 14865
+   },
+   {
+    "pred": 0.456,
+    "realized": 0.492,
+    "n": 14865
+   },
+   {
+    "pred": 0.485,
+    "realized": 0.457,
+    "n": 14864
+   },
+   {
+    "pred": 0.51,
+    "realized": 0.443,
+    "n": 14865
+   },
+   {
+    "pred": 0.576,
+    "realized": 0.491,
+    "n": 14865
+   }
+  ],
+  "p_value": 0.9967,
+  "null_p95": 0.5095,
+  "trades": {
+   "n": 3717,
+   "avg_net_pct": -0.09,
+   "win_pct": 47.8,
+   "base_avg_pct": -0.01,
+   "p_vs_random": 0.8142
+  },
+  "passes": false,
+  "verdict": "KHÔNG vượt benchmark ngẫu nhiên / không tốt hơn dự đoán nền → DỪNG, không dùng mô hình này"
+ },
+ "10": {
+  "task": "cls",
+  "h": 10,
+  "folds": 24,
+  "split": {
+   "train": 252,
+   "validation": 63,
+   "test": 63
+  },
+  "lambda_chosen": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.001,
+   1.0,
+   1.0,
+   0.01,
+   1.0,
+   1.0,
+   1.0,
+   0.01,
+   0.001,
+   0.001,
+   0.01,
+   1.0,
+   1.0,
+   1.0,
+   0.001,
+   1.0,
+   1.0
+  ],
+  "alpha": 0.016666666666666666,
+  "test_rows": 74208,
+  "auc": 0.4619,
+  "logloss": 0.7144,
+  "logloss_baseline": 0.7083,
+  "brier": 0.2604,
+  "base_rate_test": 0.5008,
+  "calibration": [
+   {
+    "pred": 0.416,
+    "realized": 0.564,
+    "n": 14842
+   },
+   {
+    "pred": 0.469,
+    "realized": 0.552,
+    "n": 14841
+   },
+   {
+    "pred": 0.514,
+    "realized": 0.437,
+    "n": 14842
+   },
+   {
+    "pred": 0.551,
+    "realized": 0.45,
+    "n": 14841
+   },
+   {
+    "pred": 0.629,
+    "realized": 0.501,
+    "n": 14842
+   }
+  ],
+  "p_value": 1.0,
+  "null_p95": 0.5118,
+  "trades": {
+   "n": 3194,
+   "avg_net_pct": 0.34,
+   "win_pct": 50.1,
+   "base_avg_pct": 0.379,
+   "p_vs_random": 0.6184
+  },
+  "passes": false,
+  "verdict": "KHÔNG vượt benchmark ngẫu nhiên / không tốt hơn dự đoán nền → DỪNG, không dùng mô hình này"
+ },
+ "20": {
+  "task": "cls",
+  "h": 20,
+  "folds": 24,
+  "split": {
+   "train": 252,
+   "validation": 63,
+   "test": 63
+  },
+  "lambda_chosen": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.1,
+   0.001,
+   1.0,
+   1.0,
+   0.001,
+   1.0,
+   1.0,
+   1.0,
+   0.001,
+   0.1,
+   0.001,
+   0.01,
+   0.001,
+   1.0,
+   1.0,
+   0.1,
+   0.001,
+   0.1,
+   1.0
+  ],
+  "alpha": 0.016666666666666666,
+  "test_rows": 74033,
+  "auc": 0.437,
+  "logloss": 0.7316,
+  "logloss_baseline": 0.7244,
+  "brier": 0.2686,
+  "base_rate_test": 0.5137,
+  "calibration": [
+   {
+    "pred": 0.412,
+    "realized": 0.603,
+    "n": 14807
+   },
+   {
+    "pred": 0.473,
+    "realized": 0.593,
+    "n": 14806
+   },
+   {
+    "pred": 0.535,
+    "realized": 0.441,
+    "n": 14807
+   },
+   {
+    "pred": 0.59,
+    "realized": 0.431,
+    "n": 14806
+   },
+   {
+    "pred": 0.675,
+    "realized": 0.5,
+    "n": 14807
+   }
+  ],
+  "p_value": 1.0,
+  "null_p95": 0.5164,
+  "trades": {
+   "n": 1922,
+   "avg_net_pct": 0.42,
+   "win_pct": 49.7,
+   "base_avg_pct": 1.141,
+   "p_vs_random": 1.0
+  },
+  "passes": false,
+  "verdict": "KHÔNG vượt benchmark ngẫu nhiên / không tốt hơn dự đoán nền → DỪNG, không dùng mô hình này"
+ }
+}

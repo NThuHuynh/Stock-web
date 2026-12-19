@@ -1,0 +1,1639 @@
+{
+ "1": {
+  "window": 21,
+  "config": {
+   "k": 5,
+   "tol": 1.0,
+   "h": 20
+  },
+  "whitelist": [
+   "bull_flag",
+   "double_bottom"
+  ],
+  "split": {
+   "validation_from": "2023-04-04",
+   "test_from": "2024-09-26"
+  },
+  "alpha_each": 0.0031,
+  "table": [
+   {
+    "key": "double_bottom",
+    "name_vi": "Hai đáy (W)",
+    "dir": 1,
+    "train": {
+     "n": 297,
+     "avg_pct": 2.05
+    },
+    "validation": {
+     "n": 147,
+     "avg_pct": 1.76
+    },
+    "test": {
+     "n": 281,
+     "avg_pct": 0.39
+    },
+    "kept": true
+   },
+   {
+    "key": "double_top",
+    "name_vi": "Hai đỉnh (M)",
+    "dir": -1,
+    "train": {
+     "n": 264,
+     "avg_pct": -0.68
+    },
+    "validation": {
+     "n": 83,
+     "avg_pct": -3.31
+    },
+    "test": {
+     "n": 217,
+     "avg_pct": -1.1
+    },
+    "kept": false
+   },
+   {
+    "key": "inverse_head_shoulders",
+    "name_vi": "Vai-đầu-vai ngược",
+    "dir": 1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "head_shoulders",
+    "name_vi": "Vai-đầu-vai",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "ascending_triangle",
+    "name_vi": "Tam giác tăng (hướng lên)",
+    "dir": 1,
+    "train": {
+     "n": 8,
+     "avg_pct": 8.5
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 4.46
+    },
+    "test": {
+     "n": 5,
+     "avg_pct": -3.01
+    },
+    "kept": false
+   },
+   {
+    "key": "descending_triangle",
+    "name_vi": "Tam giác giảm (hướng xuống)",
+    "dir": -1,
+    "train": {
+     "n": 3,
+     "avg_pct": 2.12
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 3.52
+    },
+    "test": {
+     "n": 7,
+     "avg_pct": 2.93
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_up",
+    "name_vi": "Tam giác cân (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 19,
+     "avg_pct": -5.58
+    },
+    "validation": {
+     "n": 6,
+     "avg_pct": 8.76
+    },
+    "test": {
+     "n": 11,
+     "avg_pct": -1.65
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_down",
+    "name_vi": "Tam giác cân (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 7,
+     "avg_pct": -4.49
+    },
+    "validation": {
+     "n": 5,
+     "avg_pct": -10.56
+    },
+    "test": {
+     "n": 9,
+     "avg_pct": 4.08
+    },
+    "kept": false
+   },
+   {
+    "key": "falling_wedge",
+    "name_vi": "Nêm hướng xuống",
+    "dir": 1,
+    "train": {
+     "n": 7,
+     "avg_pct": -2.87
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 5.63
+    },
+    "test": {
+     "n": 24,
+     "avg_pct": -5.53
+    },
+    "kept": false
+   },
+   {
+    "key": "rising_wedge",
+    "name_vi": "Nêm hướng lên",
+    "dir": -1,
+    "train": {
+     "n": 23,
+     "avg_pct": -6.13
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 13,
+     "avg_pct": 1.99
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_up",
+    "name_vi": "Hình chữ nhật (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 3,
+     "avg_pct": 4.08
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 1.8
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_down",
+    "name_vi": "Hình chữ nhật (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 1,
+     "avg_pct": 13.64
+    },
+    "validation": {
+     "n": 2,
+     "avg_pct": -21.21
+    },
+    "test": {
+     "n": 4,
+     "avg_pct": 5.91
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_flag",
+    "name_vi": "Cờ chữ nhật tăng",
+    "dir": 1,
+    "train": {
+     "n": 14,
+     "avg_pct": 4.32
+    },
+    "validation": {
+     "n": 11,
+     "avg_pct": 3.72
+    },
+    "test": {
+     "n": 14,
+     "avg_pct": 4.49
+    },
+    "kept": true
+   },
+   {
+    "key": "bear_flag",
+    "name_vi": "Cờ chữ nhật giảm",
+    "dir": -1,
+    "train": {
+     "n": 49,
+     "avg_pct": -4.08
+    },
+    "validation": {
+     "n": 5,
+     "avg_pct": 0.64
+    },
+    "test": {
+     "n": 26,
+     "avg_pct": -2.65
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_pennant",
+    "name_vi": "Cờ đuôi nheo tăng",
+    "dir": 1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": -7.29
+    },
+    "test": {
+     "n": 1,
+     "avg_pct": -13.68
+    },
+    "kept": false
+   },
+   {
+    "key": "bear_pennant",
+    "name_vi": "Cờ đuôi nheo giảm",
+    "dir": -1,
+    "train": {
+     "n": 7,
+     "avg_pct": 1.84
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 10.93
+    },
+    "test": {
+     "n": 2,
+     "avg_pct": -6.64
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_bottom",
+    "name_vi": "Đáy vòng cung",
+    "dir": 1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_top",
+    "name_vi": "Đỉnh vòng cung",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle",
+    "name_vi": "Cốc và tay cầm",
+    "dir": 1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle_inverted",
+    "name_vi": "Cốc và tay cầm ngược",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   }
+  ],
+  "mua_all": {
+   "n": 179,
+   "avg_pct": -0.45,
+   "base_pct": 0.272,
+   "p": 0.8371
+  },
+  "passes_mua_all": false,
+  "ban_all": {
+   "n": 174,
+   "avg_pct": -0.82,
+   "base_pct": -0.675,
+   "p": 0.5882
+  },
+  "passes_ban_all": false,
+  "mua_sel": {
+   "n": 160,
+   "avg_pct": -0.34,
+   "base_pct": 0.272,
+   "p": 0.7721
+  },
+  "passes_mua_sel": false,
+  "ban_sel": {
+   "n": 0,
+   "avg_pct": null,
+   "base_pct": -0.675,
+   "p": null
+  },
+  "passes_ban_sel": false,
+  "verdict": "KHÔNG thành phần nào vượt benchmark ngẫu nhiên → DỪNG, tín hiệu mô hình giá chỉ mang tính minh họa"
+ },
+ "3": {
+  "window": 63,
+  "config": {
+   "k": 5,
+   "tol": 1.0,
+   "h": 20
+  },
+  "whitelist": [
+   "bull_flag",
+   "double_bottom",
+   "falling_wedge",
+   "rounding_top"
+  ],
+  "split": {
+   "validation_from": "2023-04-04",
+   "test_from": "2024-09-26"
+  },
+  "alpha_each": 0.0031,
+  "table": [
+   {
+    "key": "double_bottom",
+    "name_vi": "Hai đáy (W)",
+    "dir": 1,
+    "train": {
+     "n": 911,
+     "avg_pct": 1.67
+    },
+    "validation": {
+     "n": 516,
+     "avg_pct": 1.01
+    },
+    "test": {
+     "n": 582,
+     "avg_pct": 0.71
+    },
+    "kept": true
+   },
+   {
+    "key": "double_top",
+    "name_vi": "Hai đỉnh (M)",
+    "dir": -1,
+    "train": {
+     "n": 577,
+     "avg_pct": -0.25
+    },
+    "validation": {
+     "n": 257,
+     "avg_pct": -3.54
+    },
+    "test": {
+     "n": 459,
+     "avg_pct": -0.22
+    },
+    "kept": false
+   },
+   {
+    "key": "inverse_head_shoulders",
+    "name_vi": "Vai-đầu-vai ngược",
+    "dir": 1,
+    "train": {
+     "n": 57,
+     "avg_pct": 2.53
+    },
+    "validation": {
+     "n": 30,
+     "avg_pct": -1.19
+    },
+    "test": {
+     "n": 34,
+     "avg_pct": -3.26
+    },
+    "kept": false
+   },
+   {
+    "key": "head_shoulders",
+    "name_vi": "Vai-đầu-vai",
+    "dir": -1,
+    "train": {
+     "n": 36,
+     "avg_pct": 4.0
+    },
+    "validation": {
+     "n": 37,
+     "avg_pct": -5.9
+    },
+    "test": {
+     "n": 60,
+     "avg_pct": 1.08
+    },
+    "kept": false
+   },
+   {
+    "key": "ascending_triangle",
+    "name_vi": "Tam giác tăng (hướng lên)",
+    "dir": 1,
+    "train": {
+     "n": 45,
+     "avg_pct": 4.23
+    },
+    "validation": {
+     "n": 12,
+     "avg_pct": -1.91
+    },
+    "test": {
+     "n": 20,
+     "avg_pct": -2.79
+    },
+    "kept": false
+   },
+   {
+    "key": "descending_triangle",
+    "name_vi": "Tam giác giảm (hướng xuống)",
+    "dir": -1,
+    "train": {
+     "n": 32,
+     "avg_pct": 3.68
+    },
+    "validation": {
+     "n": 14,
+     "avg_pct": -7.32
+    },
+    "test": {
+     "n": 52,
+     "avg_pct": 1.18
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_up",
+    "name_vi": "Tam giác cân (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 188,
+     "avg_pct": -2.16
+    },
+    "validation": {
+     "n": 66,
+     "avg_pct": 0.1
+    },
+    "test": {
+     "n": 118,
+     "avg_pct": -0.29
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_down",
+    "name_vi": "Tam giác cân (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 139,
+     "avg_pct": -0.03
+    },
+    "validation": {
+     "n": 95,
+     "avg_pct": -4.12
+    },
+    "test": {
+     "n": 115,
+     "avg_pct": 1.33
+    },
+    "kept": false
+   },
+   {
+    "key": "falling_wedge",
+    "name_vi": "Nêm hướng xuống",
+    "dir": 1,
+    "train": {
+     "n": 183,
+     "avg_pct": 1.36
+    },
+    "validation": {
+     "n": 70,
+     "avg_pct": 2.7
+    },
+    "test": {
+     "n": 200,
+     "avg_pct": -1.55
+    },
+    "kept": true
+   },
+   {
+    "key": "rising_wedge",
+    "name_vi": "Nêm hướng lên",
+    "dir": -1,
+    "train": {
+     "n": 302,
+     "avg_pct": -2.95
+    },
+    "validation": {
+     "n": 140,
+     "avg_pct": -4.11
+    },
+    "test": {
+     "n": 160,
+     "avg_pct": 0.9
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_up",
+    "name_vi": "Hình chữ nhật (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 16,
+     "avg_pct": 0.19
+    },
+    "validation": {
+     "n": 2,
+     "avg_pct": 1.29
+    },
+    "test": {
+     "n": 3,
+     "avg_pct": 0.67
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_down",
+    "name_vi": "Hình chữ nhật (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 2,
+     "avg_pct": 6.91
+    },
+    "validation": {
+     "n": 4,
+     "avg_pct": -9.39
+    },
+    "test": {
+     "n": 11,
+     "avg_pct": 1.99
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_flag",
+    "name_vi": "Cờ chữ nhật tăng",
+    "dir": 1,
+    "train": {
+     "n": 36,
+     "avg_pct": 3.13
+    },
+    "validation": {
+     "n": 13,
+     "avg_pct": 3.13
+    },
+    "test": {
+     "n": 22,
+     "avg_pct": 2.03
+    },
+    "kept": true
+   },
+   {
+    "key": "bear_flag",
+    "name_vi": "Cờ chữ nhật giảm",
+    "dir": -1,
+    "train": {
+     "n": 76,
+     "avg_pct": -1.3
+    },
+    "validation": {
+     "n": 9,
+     "avg_pct": -0.07
+    },
+    "test": {
+     "n": 39,
+     "avg_pct": -1.38
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_pennant",
+    "name_vi": "Cờ đuôi nheo tăng",
+    "dir": 1,
+    "train": {
+     "n": 1,
+     "avg_pct": -9.3
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": -7.29
+    },
+    "test": {
+     "n": 1,
+     "avg_pct": -13.68
+    },
+    "kept": false
+   },
+   {
+    "key": "bear_pennant",
+    "name_vi": "Cờ đuôi nheo giảm",
+    "dir": -1,
+    "train": {
+     "n": 8,
+     "avg_pct": 4.35
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 10.93
+    },
+    "test": {
+     "n": 2,
+     "avg_pct": -6.64
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_bottom",
+    "name_vi": "Đáy vòng cung",
+    "dir": 1,
+    "train": {
+     "n": 39,
+     "avg_pct": 1.4
+    },
+    "validation": {
+     "n": 2,
+     "avg_pct": -10.07
+    },
+    "test": {
+     "n": 2,
+     "avg_pct": -13.97
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_top",
+    "name_vi": "Đỉnh vòng cung",
+    "dir": -1,
+    "train": {
+     "n": 63,
+     "avg_pct": 5.26
+    },
+    "validation": {
+     "n": 8,
+     "avg_pct": 0.43
+    },
+    "test": {
+     "n": 10,
+     "avg_pct": -0.48
+    },
+    "kept": true
+   },
+   {
+    "key": "cup_handle",
+    "name_vi": "Cốc và tay cầm",
+    "dir": 1,
+    "train": {
+     "n": 4,
+     "avg_pct": 8.37
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 1,
+     "avg_pct": -2.55
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle_inverted",
+    "name_vi": "Cốc và tay cầm ngược",
+    "dir": -1,
+    "train": {
+     "n": 4,
+     "avg_pct": 19.52
+    },
+    "validation": {
+     "n": 2,
+     "avg_pct": 7.39
+    },
+    "test": {
+     "n": 4,
+     "avg_pct": -4.22
+    },
+    "kept": false
+   }
+  ],
+  "mua_all": {
+   "n": 408,
+   "avg_pct": -0.31,
+   "base_pct": 0.272,
+   "p": 0.8736
+  },
+  "passes_mua_all": false,
+  "ban_all": {
+   "n": 402,
+   "avg_pct": 0.44,
+   "base_pct": -0.675,
+   "p": 0.017
+  },
+  "passes_ban_all": false,
+  "mua_sel": {
+   "n": 346,
+   "avg_pct": -0.29,
+   "base_pct": 0.272,
+   "p": 0.8551
+  },
+  "passes_mua_sel": false,
+  "ban_sel": {
+   "n": 9,
+   "avg_pct": -0.89,
+   "base_pct": -0.675,
+   "p": 0.5552
+  },
+  "passes_ban_sel": false,
+  "verdict": "KHÔNG thành phần nào vượt benchmark ngẫu nhiên → DỪNG, tín hiệu mô hình giá chỉ mang tính minh họa"
+ },
+ "6": {
+  "window": 126,
+  "config": {
+   "k": 3,
+   "tol": 0.5,
+   "h": 20
+  },
+  "whitelist": [
+   "bull_flag",
+   "double_bottom",
+   "inverse_head_shoulders"
+  ],
+  "split": {
+   "validation_from": "2023-04-04",
+   "test_from": "2024-09-26"
+  },
+  "alpha_each": 0.0031,
+  "table": [
+   {
+    "key": "double_bottom",
+    "name_vi": "Hai đáy (W)",
+    "dir": 1,
+    "train": {
+     "n": 186,
+     "avg_pct": 1.43
+    },
+    "validation": {
+     "n": 87,
+     "avg_pct": 1.34
+    },
+    "test": {
+     "n": 94,
+     "avg_pct": 1.61
+    },
+    "kept": true
+   },
+   {
+    "key": "double_top",
+    "name_vi": "Hai đỉnh (M)",
+    "dir": -1,
+    "train": {
+     "n": 104,
+     "avg_pct": -0.83
+    },
+    "validation": {
+     "n": 39,
+     "avg_pct": -3.64
+    },
+    "test": {
+     "n": 104,
+     "avg_pct": 0.41
+    },
+    "kept": false
+   },
+   {
+    "key": "inverse_head_shoulders",
+    "name_vi": "Vai-đầu-vai ngược",
+    "dir": 1,
+    "train": {
+     "n": 16,
+     "avg_pct": 5.47
+    },
+    "validation": {
+     "n": 4,
+     "avg_pct": 2.98
+    },
+    "test": {
+     "n": 12,
+     "avg_pct": -1.55
+    },
+    "kept": true
+   },
+   {
+    "key": "head_shoulders",
+    "name_vi": "Vai-đầu-vai",
+    "dir": -1,
+    "train": {
+     "n": 16,
+     "avg_pct": -3.55
+    },
+    "validation": {
+     "n": 3,
+     "avg_pct": 2.45
+    },
+    "test": {
+     "n": 4,
+     "avg_pct": 1.16
+    },
+    "kept": false
+   },
+   {
+    "key": "ascending_triangle",
+    "name_vi": "Tam giác tăng (hướng lên)",
+    "dir": 1,
+    "train": {
+     "n": 5,
+     "avg_pct": 1.58
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": -2.77
+    },
+    "test": {
+     "n": 2,
+     "avg_pct": -3.51
+    },
+    "kept": false
+   },
+   {
+    "key": "descending_triangle",
+    "name_vi": "Tam giác giảm (hướng xuống)",
+    "dir": -1,
+    "train": {
+     "n": 3,
+     "avg_pct": 4.21
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": -5.53
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_up",
+    "name_vi": "Tam giác cân (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 40,
+     "avg_pct": -0.16
+    },
+    "validation": {
+     "n": 5,
+     "avg_pct": 2.59
+    },
+    "test": {
+     "n": 17,
+     "avg_pct": -3.61
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_down",
+    "name_vi": "Tam giác cân (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 32,
+     "avg_pct": 1.25
+    },
+    "validation": {
+     "n": 14,
+     "avg_pct": -4.57
+    },
+    "test": {
+     "n": 15,
+     "avg_pct": 1.14
+    },
+    "kept": false
+   },
+   {
+    "key": "falling_wedge",
+    "name_vi": "Nêm hướng xuống",
+    "dir": 1,
+    "train": {
+     "n": 16,
+     "avg_pct": -0.91
+    },
+    "validation": {
+     "n": 8,
+     "avg_pct": 3.89
+    },
+    "test": {
+     "n": 14,
+     "avg_pct": 2.38
+    },
+    "kept": false
+   },
+   {
+    "key": "rising_wedge",
+    "name_vi": "Nêm hướng lên",
+    "dir": -1,
+    "train": {
+     "n": 45,
+     "avg_pct": -1.83
+    },
+    "validation": {
+     "n": 18,
+     "avg_pct": -3.21
+    },
+    "test": {
+     "n": 28,
+     "avg_pct": -8.84
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_up",
+    "name_vi": "Hình chữ nhật (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 2,
+     "avg_pct": 20.83
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_down",
+    "name_vi": "Hình chữ nhật (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_flag",
+    "name_vi": "Cờ chữ nhật tăng",
+    "dir": 1,
+    "train": {
+     "n": 30,
+     "avg_pct": 0.71
+    },
+    "validation": {
+     "n": 6,
+     "avg_pct": 4.58
+    },
+    "test": {
+     "n": 22,
+     "avg_pct": 3.42
+    },
+    "kept": true
+   },
+   {
+    "key": "bear_flag",
+    "name_vi": "Cờ chữ nhật giảm",
+    "dir": -1,
+    "train": {
+     "n": 90,
+     "avg_pct": -6.12
+    },
+    "validation": {
+     "n": 6,
+     "avg_pct": 2.46
+    },
+    "test": {
+     "n": 43,
+     "avg_pct": 3.67
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_pennant",
+    "name_vi": "Cờ đuôi nheo tăng",
+    "dir": 1,
+    "train": {
+     "n": 3,
+     "avg_pct": 9.22
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 5.75
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "bear_pennant",
+    "name_vi": "Cờ đuôi nheo giảm",
+    "dir": -1,
+    "train": {
+     "n": 3,
+     "avg_pct": 1.89
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 1,
+     "avg_pct": -3.15
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_bottom",
+    "name_vi": "Đáy vòng cung",
+    "dir": 1,
+    "train": {
+     "n": 22,
+     "avg_pct": 1.85
+    },
+    "validation": {
+     "n": 2,
+     "avg_pct": 6.36
+    },
+    "test": {
+     "n": 3,
+     "avg_pct": -5.63
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_top",
+    "name_vi": "Đỉnh vòng cung",
+    "dir": -1,
+    "train": {
+     "n": 24,
+     "avg_pct": 10.66
+    },
+    "validation": {
+     "n": 4,
+     "avg_pct": -1.2
+    },
+    "test": {
+     "n": 7,
+     "avg_pct": -0.13
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle",
+    "name_vi": "Cốc và tay cầm",
+    "dir": 1,
+    "train": {
+     "n": 2,
+     "avg_pct": -16.77
+    },
+    "validation": {
+     "n": 2,
+     "avg_pct": 8.43
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle_inverted",
+    "name_vi": "Cốc và tay cầm ngược",
+    "dir": -1,
+    "train": {
+     "n": 3,
+     "avg_pct": -19.12
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": 8.06
+    },
+    "test": {
+     "n": 1,
+     "avg_pct": 1.71
+    },
+    "kept": false
+   }
+  ],
+  "mua_all": {
+   "n": 113,
+   "avg_pct": -0.07,
+   "base_pct": 0.272,
+   "p": 0.6187
+  },
+  "passes_mua_all": false,
+  "ban_all": {
+   "n": 130,
+   "avg_pct": 0.04,
+   "base_pct": -0.675,
+   "p": 0.2439
+  },
+  "passes_ban_all": false,
+  "mua_sel": {
+   "n": 89,
+   "avg_pct": 0.69,
+   "base_pct": 0.272,
+   "p": 0.3463
+  },
+  "passes_mua_sel": false,
+  "ban_sel": {
+   "n": 0,
+   "avg_pct": null,
+   "base_pct": -0.675,
+   "p": null
+  },
+  "passes_ban_sel": false,
+  "verdict": "KHÔNG thành phần nào vượt benchmark ngẫu nhiên → DỪNG, tín hiệu mô hình giá chỉ mang tính minh họa"
+ },
+ "12": {
+  "window": 252,
+  "config": {
+   "k": 5,
+   "tol": 1.0,
+   "h": 10
+  },
+  "whitelist": [
+   "double_bottom",
+   "falling_wedge",
+   "head_shoulders",
+   "symmetrical_triangle_up"
+  ],
+  "split": {
+   "validation_from": "2023-04-04",
+   "test_from": "2024-09-26"
+  },
+  "alpha_each": 0.0031,
+  "table": [
+   {
+    "key": "double_bottom",
+    "name_vi": "Hai đáy (W)",
+    "dir": 1,
+    "train": {
+     "n": 172,
+     "avg_pct": 1.18
+    },
+    "validation": {
+     "n": 90,
+     "avg_pct": 1.09
+    },
+    "test": {
+     "n": 73,
+     "avg_pct": -0.48
+    },
+    "kept": true
+   },
+   {
+    "key": "double_top",
+    "name_vi": "Hai đỉnh (M)",
+    "dir": -1,
+    "train": {
+     "n": 62,
+     "avg_pct": 4.19
+    },
+    "validation": {
+     "n": 47,
+     "avg_pct": -0.95
+    },
+    "test": {
+     "n": 51,
+     "avg_pct": 0.9
+    },
+    "kept": false
+   },
+   {
+    "key": "inverse_head_shoulders",
+    "name_vi": "Vai-đầu-vai ngược",
+    "dir": 1,
+    "train": {
+     "n": 10,
+     "avg_pct": 0.11
+    },
+    "validation": {
+     "n": 11,
+     "avg_pct": -3.33
+    },
+    "test": {
+     "n": 1,
+     "avg_pct": -6.09
+    },
+    "kept": false
+   },
+   {
+    "key": "head_shoulders",
+    "name_vi": "Vai-đầu-vai",
+    "dir": -1,
+    "train": {
+     "n": 6,
+     "avg_pct": 3.15
+    },
+    "validation": {
+     "n": 6,
+     "avg_pct": 4.41
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": true
+   },
+   {
+    "key": "ascending_triangle",
+    "name_vi": "Tam giác tăng (hướng lên)",
+    "dir": 1,
+    "train": {
+     "n": 1,
+     "avg_pct": -0.98
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "descending_triangle",
+    "name_vi": "Tam giác giảm (hướng xuống)",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "symmetrical_triangle_up",
+    "name_vi": "Tam giác cân (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 8,
+     "avg_pct": 4.9
+    },
+    "validation": {
+     "n": 3,
+     "avg_pct": 1.74
+    },
+    "test": {
+     "n": 6,
+     "avg_pct": -5.51
+    },
+    "kept": true
+   },
+   {
+    "key": "symmetrical_triangle_down",
+    "name_vi": "Tam giác cân (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 5,
+     "avg_pct": -1.8
+    },
+    "validation": {
+     "n": 1,
+     "avg_pct": -0.37
+    },
+    "test": {
+     "n": 6,
+     "avg_pct": 8.35
+    },
+    "kept": false
+   },
+   {
+    "key": "falling_wedge",
+    "name_vi": "Nêm hướng xuống",
+    "dir": 1,
+    "train": {
+     "n": 5,
+     "avg_pct": 6.68
+    },
+    "validation": {
+     "n": 4,
+     "avg_pct": 2.03
+    },
+    "test": {
+     "n": 3,
+     "avg_pct": -0.23
+    },
+    "kept": true
+   },
+   {
+    "key": "rising_wedge",
+    "name_vi": "Nêm hướng lên",
+    "dir": -1,
+    "train": {
+     "n": 10,
+     "avg_pct": -5.58
+    },
+    "validation": {
+     "n": 4,
+     "avg_pct": 7.09
+    },
+    "test": {
+     "n": 3,
+     "avg_pct": 8.93
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_up",
+    "name_vi": "Hình chữ nhật (bứt phá lên)",
+    "dir": 1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "rectangle_down",
+    "name_vi": "Hình chữ nhật (phá xuống)",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_flag",
+    "name_vi": "Cờ chữ nhật tăng",
+    "dir": 1,
+    "train": {
+     "n": 19,
+     "avg_pct": -3.24
+    },
+    "validation": {
+     "n": 8,
+     "avg_pct": -0.67
+    },
+    "test": {
+     "n": 20,
+     "avg_pct": 4.09
+    },
+    "kept": false
+   },
+   {
+    "key": "bear_flag",
+    "name_vi": "Cờ chữ nhật giảm",
+    "dir": -1,
+    "train": {
+     "n": 119,
+     "avg_pct": 0.28
+    },
+    "validation": {
+     "n": 7,
+     "avg_pct": -8.56
+    },
+    "test": {
+     "n": 43,
+     "avg_pct": 6.38
+    },
+    "kept": false
+   },
+   {
+    "key": "bull_pennant",
+    "name_vi": "Cờ đuôi nheo tăng",
+    "dir": 1,
+    "train": {
+     "n": 1,
+     "avg_pct": 3.72
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "bear_pennant",
+    "name_vi": "Cờ đuôi nheo giảm",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_bottom",
+    "name_vi": "Đáy vòng cung",
+    "dir": 1,
+    "train": {
+     "n": 5,
+     "avg_pct": -3.22
+    },
+    "validation": {
+     "n": 3,
+     "avg_pct": 13.45
+    },
+    "test": {
+     "n": 2,
+     "avg_pct": 3.52
+    },
+    "kept": false
+   },
+   {
+    "key": "rounding_top",
+    "name_vi": "Đỉnh vòng cung",
+    "dir": -1,
+    "train": {
+     "n": 12,
+     "avg_pct": -3.94
+    },
+    "validation": {
+     "n": 5,
+     "avg_pct": -7.6
+    },
+    "test": {
+     "n": 7,
+     "avg_pct": 1.52
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle",
+    "name_vi": "Cốc và tay cầm",
+    "dir": 1,
+    "train": {
+     "n": 1,
+     "avg_pct": -7.64
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "kept": false
+   },
+   {
+    "key": "cup_handle_inverted",
+    "name_vi": "Cốc và tay cầm ngược",
+    "dir": -1,
+    "train": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "validation": {
+     "n": 0,
+     "avg_pct": null
+    },
+    "test": {
+     "n": 4,
+     "avg_pct": -2.6
+    },
+    "kept": false
+   }
+  ],
+  "mua_all": {
+   "n": 60,
+   "avg_pct": 0.05,
+   "base_pct": -0.1,
+   "p": 0.4413
+  },
+  "passes_mua_all": false,
+  "ban_all": {
+   "n": 65,
+   "avg_pct": 1.1,
+   "base_pct": -0.3,
+   "p": 0.0555
+  },
+  "passes_ban_all": false,
+  "mua_sel": {
+   "n": 46,
+   "avg_pct": -0.47,
+   "base_pct": -0.1,
+   "p": 0.6422
+  },
+  "passes_mua_sel": false,
+  "ban_sel": {
+   "n": 0,
+   "avg_pct": null,
+   "base_pct": -0.3,
+   "p": null
+  },
+  "passes_ban_sel": false,
+  "verdict": "KHÔNG thành phần nào vượt benchmark ngẫu nhiên → DỪNG, tín hiệu mô hình giá chỉ mang tính minh họa"
+ }
+}
